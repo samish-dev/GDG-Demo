@@ -3,7 +3,34 @@
 		"microsoft.docs.mcp": {
 			"type": "http",
 			"url": "https://learn.microsoft.com/api/mcp"
-		}
+		},
+		"shadcn": {
+		  "command": "npx",
+		  "args": [
+			"shadcn@latest",
+			"mcp"
+		  ]
+		},
+		"sequential-thinking": {
+		  "command": "npx",
+		  "args": [
+			"-y",
+			"@modelcontextprotocol/server-sequential-thinking"
+		  ]
+		},
+		"memory": {
+		  "command": "npx",
+		  "args": [
+			"-y",
+			"@modelcontextprotocol/server-memory"
+		  ]
+		},
+		"playwright": {
+		  "command": "npx",
+		  "args": [
+			"@playwright/mcp@latest"
+		  ]
+		},
 	},
 	"inputs": []
 }
